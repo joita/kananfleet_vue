@@ -3,8 +3,8 @@ import Router from 'vue-router'
 import { interopDefault } from './utils'
 import scrollBehavior from './router.scrollBehavior.js'
 
-const _618942d7 = () => interopDefault(import('..\\pages\\recepcionTaller.vue' /* webpackChunkName: "pages_recepcionTaller" */))
-const _4074572f = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages_index" */))
+const _731c9ed0 = () => interopDefault(import('..\\pages\\recepcionTaller.vue' /* webpackChunkName: "pages_recepcionTaller" */))
+const _33d5d230 = () => interopDefault(import('..\\pages\\index.vue' /* webpackChunkName: "pages_index" */))
 
 Vue.use(Router)
 
@@ -17,11 +17,11 @@ export const routerOptions = {
 
   routes: [{
     path: "/recepcionTaller",
-    component: _618942d7,
+    component: _731c9ed0,
     name: "recepcionTaller"
   }, {
-    path: "/:id?",
-    component: _4074572f,
+    path: "/",
+    component: _33d5d230,
     name: "index"
   }],
 

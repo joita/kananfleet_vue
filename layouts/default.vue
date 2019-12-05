@@ -82,7 +82,7 @@ export default {
         {
           icon: 'mdi-clipboard-text',
           title: 'Gestión Hojas de Inspección',
-          to: '/' + window.SocioID
+          to: '/'
         },
         {
           icon: 'mdi-clipboard-check',

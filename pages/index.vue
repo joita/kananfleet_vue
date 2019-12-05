@@ -258,14 +258,12 @@
 <script>
 import { AgGridVue } from '@ag-grid-community/vue'
 import { AllCommunityModules } from '@ag-grid-community/all-modules'
-import { TweenMax } from 'gsap/TweenMax.js'
-import axios from 'axios'
 export default {
-  validate ({ params }) {
+  /* validate ({ params }) {
     window.SocioID = params.id
     console.log(window.SocioID)
     return !isNaN(+params.id)
-  },
+  }, */
   components: {
     AgGridVue
   },
@@ -343,11 +341,6 @@ export default {
                          </svg>`
 
       vm.svgTest = newSvg
-      if (TweenMax.isTweening(vm.$refs.incomingDef)) {
-        TweenMax.killTweensOf(vm.$refs.incomingDef)
-        vm.$refs.incomingDef.style.opacity = '1'
-      }
-      TweenMax.to(vm.$refs.incomingDef, 0.5, { opacity: 0.3, repeat: -1, yoyo: true })
     }
   },
   beforeMount () {
@@ -367,16 +360,6 @@ export default {
   },
   mounted () {
     window.vm = this
-    window.apiConsumer = axios.create({
-      baseURL: 'http://webapiandroidtest.administraflotilla.com/api/Vehiculo/GetByEmpresaID/50',
-      headers: { 'Content-Type': 'application/json;charset=UTF-8', 'X_PUBLIC_KEY': 'da501aae-0b22-407d-857e-243328b526e0', 'X_TIME': '2019-08-02', 'X_TOKEN': 'HqQNcv2a+9gInnFKB6DUFWa3vZsiza/+iFKCPk8gT5E=' } })
-    window.configApi = {
-      method: 'get',
-      withCredentials: true,
-      url: 'http://webapiandroidtest.administraflotilla.com/api/Vehiculo/GetByEmpresaID/50',
-      headers: { 'Content-Type': 'application/json', 'X_PUBLIC_KEY': 'da501aae-0b22-407d-857e-243328b526e0', 'X_TIME': '2019-08-02', 'X_TOKEN': 'HqQNcv2a+9gInnFKB6DUFWa3vZsiza/+iFKCPk8gT5E='
-      }
-    }
   }
 }
 </script>

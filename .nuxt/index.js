@@ -11,8 +11,8 @@ import { setContext, getLocation, getRouteData, normalizeError } from './utils'
 
 /* Plugins */
 
-import nuxt_plugin_plugin_25560104 from 'nuxt_plugin_plugin_25560104' // Source: .\\vuetify\\plugin.js (mode: 'all')
-import nuxt_plugin_axios_0cafa54e from 'nuxt_plugin_axios_0cafa54e' // Source: .\\axios.js (mode: 'all')
+import nuxt_plugin_plugin_0f566d8b from 'nuxt_plugin_plugin_0f566d8b' // Source: .\\vuetify\\plugin.js (mode: 'all')
+import nuxt_plugin_axios_75494cac from 'nuxt_plugin_axios_75494cac' // Source: .\\axios.js (mode: 'all')
 
 // Component: <ClientOnly>
 Vue.component(ClientOnly.name, ClientOnly)
@@ -146,12 +146,12 @@ async function createApp (ssrContext) {
 
   // Plugin execution
 
-  if (typeof nuxt_plugin_plugin_25560104 === 'function') {
-    await nuxt_plugin_plugin_25560104(app.context, inject)
+  if (typeof nuxt_plugin_plugin_0f566d8b === 'function') {
+    await nuxt_plugin_plugin_0f566d8b(app.context, inject)
   }
 
-  if (typeof nuxt_plugin_axios_0cafa54e === 'function') {
-    await nuxt_plugin_axios_0cafa54e(app.context, inject)
+  if (typeof nuxt_plugin_axios_75494cac === 'function') {
+    await nuxt_plugin_axios_75494cac(app.context, inject)
   }
 
   // If server-side, wait for async component to be resolved first
