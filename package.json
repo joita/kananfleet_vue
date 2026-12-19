@@ -18,7 +18,7 @@
     "fs": "0.0.1-security",
     "gsap": "^3.0.1",
     "net": "^1.0.2",
-    "nuxt": "^2.0.0",
+    "nuxt": "^2.18.1",
     "tls": "0.0.1",
     "unirest": "^0.6.0",
     "vue-property-decorator": "^8.3.0"
